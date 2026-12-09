@@ -1,0 +1,13 @@
+Laporan Pertemuan 2
+Topik: Menghubungkan Repository Lokal ke GitHub
+
+Nama  : Aisha Galuh Sekarlangit
+NIM   : 26051122071
+Kelas : CE-1E
+
+Ringkasan kegiatan:
+1. Melacak perubahan file dengan git status dan git diff.
+2. Membuat repository publik praktikum-ptik di GitHub.
+3. Menghubungkan repository lokal dengan git remote add origin.
+4. Mengunggah proyek ke GitHub dengan git push -u origin main.
+5. Mencoba branch dan merge sebagai materi pengayaan.

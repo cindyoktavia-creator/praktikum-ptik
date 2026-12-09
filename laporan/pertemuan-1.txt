@@ -1,0 +1,13 @@
+Laporan Pertemuan 1
+Topik: Pengenalan Version Control System dan Git
+
+Nama  : Aisha Galuh Sekarlangit
+NIM   : 26051122071
+Kelas : CE-1E
+
+Ringkasan kegiatan:
+1. Mempelajari fungsi Version Control System (VCS) untuk mencatat perubahan file proyek.
+2. Memeriksa dan mengonfigurasi Git (git --version, user.name, user.email).
+3. Membuat repository lokal dengan git init.
+4. Mengikuti alur git status, git add, dan git commit.
+5. Melihat riwayat commit dengan git log --oneline.
